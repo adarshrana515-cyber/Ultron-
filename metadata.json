@@ -1,0 +1,6 @@
+{
+  "name": "J.A.R.V.I.S. — Personal AI Assistant",
+  "description": "Just A Rather Very Intelligent System: a futuristic red, blue, and black HUD personal AI assistant with voice recognition, neural speech, web search, and smart productivity tools.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
